@@ -1,0 +1,324 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+list-style: none;
+text-decoration: none;
+}
+body{
+    background-color: #f4f4f4;
+}
+.header{
+    padding: 20px 50px;
+    background-color: #ffff;
+
+}
+.container{
+    min-width: 1240px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 20px;
+}
+.header__nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1015px;
+}
+.logo{
+    width: 200px;
+}
+.header__right{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+.btn{
+    width: 30px;
+    height: 30px;
+}
+.header__btn{
+    display: flex;
+    align-items: center;
+gap: 2px;
+border: none;
+outline: none;
+font-size: 30px;
+font-weight: 500;
+}
+.header__subscribe{
+    width: 180px;
+    height: 65px;
+    padding: 10px 0;
+    border-radius: 15px;
+    background-color:/* Rectangle 1 */
+position: absolute;
+background: linear-gradient(90deg, #BD4BFF 15.38%, #37A8FF 48.08%, #4DD3FF 73.08%, #2DF8FF 92.79%);
+    border: none;
+    color: #ffff;
+    font-size: 22px;
+    font-weight: 600;
+}
+.olov{
+    width: 84px;
+    height: 65px;
+    border: 1px solid #dfe1f3;
+    border-radius: 10px;
+    background-color: #ffff;
+    color: #fc6736;
+ display: flex;
+ gap: 5px;
+ justify-content: center;
+ align-items: center;
+
+}
+.coin{
+    width: 120px;
+    height: 65px;
+    border: 1px solid #dfe1f3;
+    border-radius: 10px;
+    background-color: #ffff;
+    color: #fc6736;
+display: flex;
+gap: 5px;
+justify-content: center;
+align-items: center;
+}
+.nnn{
+    width: 15px;
+    height: 25px;
+}
+.chaqmoq{
+       width: 87px;
+    height: 65px;
+    border: 1px solid #dfe1f3;
+    border-radius: 10px;
+    background-color: #ffff;
+    color: #fc6736;
+ display: flex;
+ gap: 12px;
+ justify-content: center;
+ align-items: center; 
+}
+/* .ring{
+width: 12px;
+height: 12px;
+} */
+.profile{
+width: 65px;
+height: 65px;
+border: 5px solid #3b4656;
+border-radius: 50px;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-left: 40px;
+}
+.ttt{
+    width: 60px;
+    height: 56px;
+}
+.main{
+    margin-top: 15px;
+}
+
+.one{
+    width: 360px;
+    height: 80px;
+    border-radius: 15px;
+padding-top: 20px;
+padding-left: 30px;
+}
+.one:hover{
+    background-color: #ffff;
+    
+}
+.one:active{
+    background-color: #fc6736;
+}
+.first__one{
+    font-size: 30px;
+    font-weight: 500;
+    font-family: "Roboto";
+     color:#475569 ;
+}
+
+.first__one:active{
+    color: #ffff;
+}
+.fa-solid{
+    margin-right: 20px;
+}
+.ikkinchi{
+width: 900px;
+height: 300px;
+padding-left: 60px;
+padding-top: 50px;
+}
+
+.container{
+    display: flex;
+   
+}
+.containerr{
+    max-width: 1200px;
+    margin-top: 20px;
+}
+.thirt{
+    width: 520px;
+    height: 150px;
+    background-color: #ffff;
+    margin: 20px 20px;
+}
+
+.uchinchi{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 90px;
+    margin-left: 40px;
+}
+.PLUS{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+   
+    
+}
+.plus{
+    width: 50px;
+    height: 45px;
+    background-color:rgb(246 249 255);
+    border-radius: 5px;
+    border: none;
+}
+.fa-plus{
+    margin: 15px 14px;
+}
+.plyus{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+   padding-top: 20px;
+padding-bottom: 20px;
+}
+.stark{
+    margin-top: 15px;
+    margin-left: 15px;
+    font-family: "Roboto";
+color: #3b4656;
+font-weight: 30px;
+    font-size: 800;
+}
+
+.hafta__kunlari{
+  font-family:"Roboto";
+  font-size: 20px;
+  font-weight: 600;
+  color: #3b4656;
+  margin-top: -10px;
+  margin-bottom: -10px;
+}
+.hafta__kunlari:active{
+    color: rgb(45, 119, 255);
+}
+.youtube{
+    display: flex;
+    gap: 30px;
+
+}
+.onlinekurs{
+    width: 110px;
+    height: 110px;
+    margin-top: 18px ;
+    margin-left: 25px;
+}
+.spider{
+    font-family: "Roboto";
+  font-size: 27px;
+  font-weight: 700;
+  color: rgb(179 192 218 );
+margin-top: 30px;
+
+}
+.ant{
+    font-family:"Roboto";
+    font-size: 20px;
+    font-weight: 400;
+    color: rgb(71, 114, 255);
+    margin-top: 20px;
+}
+
+.TYPING{
+    display: flex;
+    gap: 30px;
+}
+
+.keyboard{
+    width: 100px;
+    height: 100px;
+}
+.loki{
+    font-family: "Roboto";
+    font-size: 27px;
+font-weight: 600;
+color: #3b4656;
+  margin-left: -20px;
+}
+.thor{
+    font-family: "Roboto";
+    font-size: 21px;
+    font-weight: 400;
+    color: #3b4656;
+      margin-left: -20px;
+}
+.thanos{
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 400;
+    color:  rgb(71, 114, 255);
+    margin-top: 15px;
+    margin-left: -20px;
+}
+.typ{
+    margin-top: 23px;
+    margin-left: 25px;
+}
+.xalk{
+    display: flex;
+    gap: 30px;
+}
+.darslar{
+    width: 110px;
+    height: 110px;
+    margin-top: 20px;
+    margin-left: 22px;
+}
+.strange{
+     font-family: "Roboto";
+  font-size: 27px;
+  font-weight: 700;
+  color: rgb(179 192 218 );
+margin-top: 30px;
+margin-left: 10px;
+margin-bottom: 20px;
+}
+.cap{
+        font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 400;
+    color:  rgb(71, 114, 255);
+    margin-top: 20px;
+    margin-left: 12px;
+}
+.reklama{
+    width:340px;
+    height: 690px;
+    margin-top: 10px;
+    margin-left: 15px;
+    border-radius: 10px;
+    position: fixed;
+ 
+}
+
